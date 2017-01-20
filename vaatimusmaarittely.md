@@ -110,6 +110,7 @@ incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minim
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
+![](https://www.lucidchart.com/publicSegments/view/e48b6a5f-b58f-4bcd-8515-1ce4266dec16/image.jpeg)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
