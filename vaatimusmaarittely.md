@@ -59,7 +59,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 Sidosryhmä | Muuta
 ---|---
-REQ | dfa
+[Käyttäjä 1](asiakasprofiili1) | Palvelun normaali käyttäjä
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
